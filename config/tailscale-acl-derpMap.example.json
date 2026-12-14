@@ -1,0 +1,22 @@
+{
+  "derpMap": {
+    "OmitDefaultRegions": false,
+    "Regions": {
+      "900": {
+        "RegionID": 900,
+        "RegionCode": "ali-qd",
+        "RegionName": "Alibaba Cloud Qingdao",
+        "Nodes": [
+          {
+            "Name": "900a",
+            "RegionID": 900,
+            "HostName": "<YOUR_SERVER_IP>",
+            "DERPPort": 443,
+            "STUNPort": 3478,
+            "CertName": "sha256-raw:<YOUR_CERT_SHA256>"
+          }
+        ]
+      }
+    }
+  }
+}

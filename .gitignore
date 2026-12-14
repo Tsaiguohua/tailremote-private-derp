@@ -1,0 +1,21 @@
+# Secrets & Keys
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+
+# Logs & Local Outputs
+*.log
+local-*
+coolapk-*
+*.tmp
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
